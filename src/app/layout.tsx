@@ -5,6 +5,7 @@ import { Sidebar } from "@/components/layout/sidebar";
 import { MobileNav } from "@/components/layout/mobile-nav";
 import { OfflineIndicator } from "@/components/features/offline-indicator";
 import { Providers, HtmlLangUpdater } from "@/components/providers";
+import { Analytics } from '@vercel/analytics/next';
 
 const inter = Inter({
   subsets: ["latin", "latin-ext"],
@@ -78,6 +79,7 @@ export default function RootLayout({
           {/* Offline Status Indicator */}
           <OfflineIndicator />
         </Providers>
+        <Analytics />
       </body>
     </html>
   );
