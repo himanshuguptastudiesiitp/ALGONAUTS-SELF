@@ -10,6 +10,7 @@
     "setup": "npm install"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "dexie": "^4.4.3",
     "dexie-react-hooks": "^4.4.0",
     "framer-motion": "^12.40.0",
